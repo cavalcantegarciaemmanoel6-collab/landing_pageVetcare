@@ -330,3 +330,111 @@ body {
     border-color: var(--verde-principal);
 }
 
+.icone-beneficio {
+    width: 85px;
+    height: 85px;
+    background-color: var(--verde-suave);
+    border-radius: 25px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.card-beneficio:hover .icone-beneficio {
+    background-color: var(--verde-claro);
+
+}
+
+.icone-beneficio img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.card-beneficio h3 {
+    font-size: 17px;
+    color: var(--verde-escuro);
+    margin-bottom: 12px;
+
+}
+
+.card-beneficio p {
+    color: #68756F;
+    font-size: 12px;
+    line-height: 1.8;
+
+}
+
+.saiba-mais {
+    display: inline-block;
+    color: var(--verde-principal);
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.informacao-beneficio {
+    margin: 30px auto 0;
+    max-width: 700px;
+    padding: 25px;
+    text-align: center;
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+    border-radius: 15px;
+    display: none;
+}
+
+.informacao-beneficio h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.informacao-beneficio p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Footer */ 
+.footer {
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+    margin: 50px 8% 0;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    border-radius: 15px 15px 0 0;
+}
+
+.footer-logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+
+.footer-texto {
+    max-width: 300px;
+    border-right: 1px solid #7A9A88;
+    padding-right: 30px;
+}
+
+.footer-texto h3 {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.footer-contato p {
+    font-size: 11px;
+    margin: 7px 0;
+}
+
+.direitos {
+    text-align: center;
+    padding: 15px;
+    color: #777777;
+    font-size: 11px;
+}
