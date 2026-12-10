@@ -1,1 +1,332 @@
-/* Escreva o seu CSS aqui */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap');
+
+/* Config. Geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --verde-escuro: #114D35;
+    --verde-principal: #0A6640;
+    --verde-claro: #D3E1DD;
+    --verde-suave: #EAF5EF;
+    --branco: #FFFFFF;
+    --preto: #121516;
+
+
+}
+
+body {
+    background-color: var(--branco);
+    color: var(--preto);
+    overflow-x: hidden;
+}
+
+/* Menu */
+
+.menu {
+    width: 100%;
+    min-height: 80px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--branco);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 21px;
+    color: var(--verde-escuro);
+    font-weight: 800;
+}
+
+.links a {
+    color: #222222;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: var(--verde-principal);
+}
+
+.botao-menu {
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+    padding: 11px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3;
+}
+
+.botao-menu:hover {
+    background-color: var(--verde-principal);
+    transform: scale(1.05);
+}
+
+/* Início */
+.inicio {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 8%;
+    background: linear-gradient(110deg, #FFFFFF 50%, #EAF5EF 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.conteudo-incio {
+    width: 45%;
+    z-index: 2;
+}
+
+.conteudo-incio h1 {
+    font-size: 65px;
+    color: var(--preto);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.conteudo-incio h2 {
+    font-size: 28px;
+    line-height: 1.8;
+    max-width: 380px;
+    margin-bottom: 25px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: var(--verde-principal);
+    color: var(--branco);
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3;
+}
+
+.botao:hover {
+    background-color: var(--verde-escuro);
+    transform: translateY(-4px);
+}
+
+.imagem-incio {
+    width: 53%;
+    height: 540px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.imagem-incio img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: bottom;
+    position: relative;
+    z-index: 2;
+}
+
+.patinha {
+    position: absolute;
+    color: #85C7A7;
+    font-size: 75px;
+    opacity: 0.6;
+    z-index: 1;
+}
+
+.patinha-1 {
+    top: 30px;
+    right: 40px;
+}
+
+.patinha-2 {
+    bottom: 40px;
+    left: 20px;
+    font-size: 45px;
+}
+
+/* Sobre */
+.sobre {
+    padding: 65px 8% 100px;
+    position: relative;
+    overflow: hidden;
+}
+
+.titulo {
+    margin-bottom: 25px;
+
+}
+
+.titulo p {
+    color: var(--verde-principal);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.titulo h2 {
+    font-size: 30px;
+    color: var(--verde-escuro);
+}
+
+.conteudo-sobre {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.imagem-sobre {
+    width: 32%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.imagem-sobre img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.texto-sobre {
+    width: 68%;
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+    padding: 35px;
+    border-radius: 15px;
+    line-height: 1.8;
+    font-size: 13px;
+    position: relative;
+    z-index: 2;
+}
+
+.texto-sobre p {
+    margin-bottom: 15px;
+}
+
+.texto-sobre p:last-child {
+    margin-bottom: 0;
+}
+
+/* Patinhas Giratórias */
+
+.bolas {
+    position: absolute;
+    right: 5%;
+    bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    z-index: 3;
+}
+
+.bola {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    animation: girar 5s linear infinite;
+    transform-origin: center;
+}
+
+.bola-1 {
+    animation-delay: 0s;
+
+}
+
+.bola-2 {
+    animation-delay: 0.3s;
+}
+
+.bola-3 {
+    animation-delay: 0.6s;
+}
+
+@keyframes girar {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Benefícios */
+.beneficios {
+    padding: 75px 8%;
+    background-color: #F6FAF8;
+
+}
+
+.titulo-beneficios {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.titulo-beneficios p {
+    color: var(--verde-principal);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.titulo-beneficios h2 {
+    color: var(--verde-escuro);
+    font-size: 35px;
+    margin: 8px 0;
+}
+
+.titulo-beneficios span {
+    color: #68756F;
+    font-size: 13px;
+}
+
+.cards-beneficios {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card-beneficio {
+    width: 33.33%;
+    background-color: var(--branco);
+    padding: 35px 25px;
+    border-radius: 18px;
+    text-align: center;
+    border: 1px solid #E0EAE4;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-beneficio:hover {
+    transform: translateY(-10);
+    box-shadow: 0 12px 30px rgba(17, 77, 53, 0.12);
+    border-color: var(--verde-principal);
+}
+
