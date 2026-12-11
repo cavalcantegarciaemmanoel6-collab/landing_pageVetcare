@@ -51,7 +51,7 @@ function mostrarBeneficio(numero) {
     caixa.style.display = "block";
 
     caixa.scrollIntoView({
-        behavior: "smooth",
+        behavior:"smooth",
         block:"nearest"
     });
 
